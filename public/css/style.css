@@ -1,0 +1,157 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: white;
+}
+
+header {
+    background: #146c43;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.btn {
+    display: inline-block;
+    background: #146c43;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.login-box {
+    width: 300px;
+    margin: 80px auto;
+    padding: 30px;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+.login-box input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px;
+}
+
+.dashboard {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 40px;
+}
+
+
+.card {
+    width: 250px;
+    padding: 25px;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+
+.card a {
+    display: inline-block;
+    margin-top: 15px;
+    background: #146c43;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.member-form,
+.member-list {
+    width: 80%;
+    margin: 30px auto;
+    text-align: center;
+}
+
+
+.member-form input,
+.member-form select {
+    display: block;
+    width: 300px;
+    padding: 10px;
+    margin: 10px auto;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+
+th, td {
+    padding: 12px;
+}
+
+.member-form {
+    width: 80%;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.member-form input,
+.member-form select {
+    display: block;
+    width: 300px;
+    padding: 10px;
+    margin: 10px auto;
+}
+
+
+.member-list {
+    width: 90%;
+    margin: 40px auto;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+}
+
+.register-box {
+    width: 400px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+
+.register-box input,
+.register-box select,
+.register-box textarea {
+
+    width: 90%;
+    padding: 12px;
+    margin: 10px;
+
+}
+
+
+.register-box textarea {
+    height: 80px;
+}

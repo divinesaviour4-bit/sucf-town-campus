@@ -1,0 +1,27 @@
+{
+  "name": "sucf-town-campus",
+  "version": "1.0.0",
+  "description": "A secure Fellowship Management System for Scripture Union Campus Fellowship (SUCF), Town Campus, University of Uyo.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/divinesaviour4-bit/sucf-town-campus.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/divinesaviour4-bit/sucf-town-campus/issues"
+  },
+  "homepage": "https://github.com/divinesaviour4-bit/sucf-town-campus#readme",
+  "dependencies": {
+    "body-parser": "^2.3.0",
+    "express": "^5.2.1",
+    "mysql2": "^3.23.2"
+  }
+}
